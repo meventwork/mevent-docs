@@ -1,8 +1,11 @@
-# Mevent Developer Documentation
-Every Event. Accounted For.
+# Mevent Documentation
 
-Mevent is an independent project in early development, targeting Robinhood Chain. The local preview and reconciliation tools use synthetic or caller-provided data. No public API, token contract, partnership or deployment is announced here.
+Developer guides for Mevent event continuity infrastructure.
 
-- [Local quickstart](quickstart.md)
-- [Architecture and status](architecture.md)
+- [Quickstart](quickstart.md) — run the local API, Core and Studio.
+- [Architecture](architecture.md) — components, integration boundaries and remaining work.
+- [Security model](security.md) — authenticity, consistency and operational limits.
 - [Protocol specifications](https://github.com/meventwork/mevent-specs)
+- [Executable examples](https://github.com/meventwork/mevent-examples)
+
+These guides describe the current development implementation, not a deployed production protocol.
